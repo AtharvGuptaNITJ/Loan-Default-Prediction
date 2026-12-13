@@ -1,0 +1,16 @@
+{
+  "initial_rows": 32581,
+  "duplicates_removed": 165,
+  "invalid_age_rows_removed": 5,
+  "invalid_emp_length_nullified": 2,
+  "final_rows": 32411,
+  "missing_values_before_imputation": {
+    "person_emp_length": 889,
+    "loan_int_rate": 3094
+  },
+  "default_rate": 0.21872203881398292,
+  "train_rows": 25928,
+  "test_rows": 6483,
+  "train_default_rate": 0.21872107374267202,
+  "test_default_rate": 0.2187258985037791
+}

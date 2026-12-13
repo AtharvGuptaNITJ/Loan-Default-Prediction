@@ -1,0 +1,226 @@
+{
+  "best_model_name": "HistGradientBoosting",
+  "recommended_threshold": 0.455,
+  "portfolio_optimal_threshold": 0.135,
+  "test_set_size": 6483,
+  "test_metrics_by_model": {
+    "LogisticRegression": {
+      "at_0.50": {
+        "roc_auc": 0.8797913443986984,
+        "pr_auc": 0.7300526005135647,
+        "accuracy": 0.7977788061082832,
+        "precision": 0.5244851258581236,
+        "recall": 0.8081805359661495,
+        "f1": 0.6361365528726062,
+        "brier_score": 0.13907611200876546,
+        "log_loss": 0.4306177624485177
+      },
+      "at_recommended_threshold": null
+    },
+    "RandomForest": {
+      "at_0.50": {
+        "roc_auc": 0.9308110222954901,
+        "pr_auc": 0.884441067480519,
+        "accuracy": 0.9279654480950177,
+        "precision": 0.9272237196765498,
+        "recall": 0.7277856135401974,
+        "f1": 0.8154879494271039,
+        "brier_score": 0.06387896246700138,
+        "log_loss": 0.23524103092202522
+      },
+      "at_recommended_threshold": null
+    },
+    "GradientBoosting": {
+      "at_0.50": {
+        "roc_auc": 0.9400307984912638,
+        "pr_auc": 0.8960001124737461,
+        "accuracy": 0.9364491747647694,
+        "precision": 0.9745283018867924,
+        "recall": 0.728490832157969,
+        "f1": 0.8337368845843423,
+        "brier_score": 0.05428751509683158,
+        "log_loss": 0.20002813100732345
+      },
+      "at_recommended_threshold": null
+    },
+    "HistGradientBoosting": {
+      "at_0.50": {
+        "roc_auc": 0.9398084422952953,
+        "pr_auc": 0.895543629310549,
+        "accuracy": 0.9367576739163967,
+        "precision": 0.9763705103969754,
+        "recall": 0.728490832157969,
+        "f1": 0.8344103392568659,
+        "brier_score": 0.05322079922476448,
+        "log_loss": 0.1929299290152851
+      },
+      "at_recommended_threshold": {
+        "roc_auc": 0.9398084422952953,
+        "pr_auc": 0.895543629310549,
+        "accuracy": 0.9359864260373284,
+        "precision": 0.9665116279069768,
+        "recall": 0.732722143864598,
+        "f1": 0.833533894905736,
+        "brier_score": 0.05322079922476448,
+        "log_loss": 0.1929299290152851
+      }
+    }
+  },
+  "top_features_permutation_importance": [
+    {
+      "feature": "person_income",
+      "importance_mean": 0.16639,
+      "importance_std": 0.00426
+    },
+    {
+      "feature": "person_home_ownership",
+      "importance_mean": 0.08609,
+      "importance_std": 0.00373
+    },
+    {
+      "feature": "loan_grade",
+      "importance_mean": 0.0766,
+      "importance_std": 0.00309
+    },
+    {
+      "feature": "loan_amnt",
+      "importance_mean": 0.06238,
+      "importance_std": 0.00174
+    },
+    {
+      "feature": "loan_intent",
+      "importance_mean": 0.04193,
+      "importance_std": 0.00244
+    },
+    {
+      "feature": "loan_percent_income",
+      "importance_mean": 0.00979,
+      "importance_std": 0.00094
+    },
+    {
+      "feature": "loan_int_rate",
+      "importance_mean": 0.00889,
+      "importance_std": 0.00177
+    },
+    {
+      "feature": "person_emp_length",
+      "importance_mean": 0.00668,
+      "importance_std": 0.00048
+    },
+    {
+      "feature": "person_age",
+      "importance_mean": 0.00535,
+      "importance_std": 0.00104
+    },
+    {
+      "feature": "cb_person_cred_hist_length",
+      "importance_mean": 0.00077,
+      "importance_std": 0.00051
+    },
+    {
+      "feature": "cb_person_default_on_file",
+      "importance_mean": -0.00012,
+      "importance_std": 7e-05
+    }
+  ],
+  "portfolio_simulation_f1_threshold": {
+    "threshold_used": 0.455,
+    "total_test_loans": 6483,
+    "total_requested_principal": 62659950.0,
+    "baseline_default_rate_pct": 21.87,
+    "baseline_expected_loss": 11457881.25,
+    "approved_loans": 5408,
+    "approval_rate_pct": 83.42,
+    "declined_loans": 1075,
+    "approved_portfolio_default_rate_pct": 7.01,
+    "approved_portfolio_expected_loss": 2589056.25,
+    "defaults_prevented": 1039,
+    "default_capture_recall_pct": 73.27,
+    "expected_loss_avoided": 8868825.0,
+    "expected_loss_reduction_pct": 77.4,
+    "risk_tier_breakdown": [
+      {
+        "risk_tier": "Low Risk",
+        "recommended_action": "Auto-Approve",
+        "loan_count": 4981,
+        "share_pct": 76.83,
+        "actual_default_rate_pct": 5.4,
+        "total_principal": 46744050.0
+      },
+      {
+        "risk_tier": "Moderate Risk",
+        "recommended_action": "Standard Review / Approve with Conditions",
+        "loan_count": 426,
+        "share_pct": 6.57,
+        "actual_default_rate_pct": 25.82,
+        "total_principal": 3790400.0
+      },
+      {
+        "risk_tier": "High Risk",
+        "recommended_action": "Manual Underwriting Review",
+        "loan_count": 61,
+        "share_pct": 0.94,
+        "actual_default_rate_pct": 47.54,
+        "total_principal": 525175.0
+      },
+      {
+        "risk_tier": "Very High Risk",
+        "recommended_action": "Decline / High Collateral Required",
+        "loan_count": 1015,
+        "share_pct": 15.66,
+        "actual_default_rate_pct": 99.51,
+        "total_principal": 11600325.0
+      }
+    ]
+  },
+  "portfolio_simulation_cost_threshold": {
+    "threshold_used": 0.135,
+    "total_test_loans": 6483,
+    "total_requested_principal": 62659950.0,
+    "baseline_default_rate_pct": 21.87,
+    "baseline_expected_loss": 11457881.25,
+    "approved_loans": 4554,
+    "approval_rate_pct": 70.25,
+    "declined_loans": 1929,
+    "approved_portfolio_default_rate_pct": 4.39,
+    "approved_portfolio_expected_loss": 1436493.75,
+    "defaults_prevented": 1218,
+    "default_capture_recall_pct": 85.9,
+    "expected_loss_avoided": 10021387.5,
+    "expected_loss_reduction_pct": 87.46,
+    "risk_tier_breakdown": [
+      {
+        "risk_tier": "Low Risk",
+        "recommended_action": "Auto-Approve",
+        "loan_count": 4981,
+        "share_pct": 76.83,
+        "actual_default_rate_pct": 5.4,
+        "total_principal": 46744050.0
+      },
+      {
+        "risk_tier": "Moderate Risk",
+        "recommended_action": "Standard Review / Approve with Conditions",
+        "loan_count": 426,
+        "share_pct": 6.57,
+        "actual_default_rate_pct": 25.82,
+        "total_principal": 3790400.0
+      },
+      {
+        "risk_tier": "High Risk",
+        "recommended_action": "Manual Underwriting Review",
+        "loan_count": 61,
+        "share_pct": 0.94,
+        "actual_default_rate_pct": 47.54,
+        "total_principal": 525175.0
+      },
+      {
+        "risk_tier": "Very High Risk",
+        "recommended_action": "Decline / High Collateral Required",
+        "loan_count": 1015,
+        "share_pct": 15.66,
+        "actual_default_rate_pct": 99.51,
+        "total_principal": 11600325.0
+      }
+    ]
+  }
+}

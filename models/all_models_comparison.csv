@@ -1,0 +1,5 @@
+model,cv_roc_auc,cv_pr_auc,cv_accuracy,cv_precision,cv_recall,cv_f1,cv_brier_score,cv_log_loss,test_roc_auc,test_pr_auc,test_accuracy,test_precision,test_recall,test_f1,test_brier_score,test_log_loss,tuned_params
+HistGradientBoosting,0.94317,0.89769,0.93451,0.96818,0.72439,0.82873,0.05394,0.1937,0.93981,0.89554,0.93676,0.97637,0.72849,0.83441,0.05322,0.19293,"{""min_samples_leaf"": 40, ""max_leaf_nodes"": 45, ""max_iter"": 250, ""learning_rate"": 0.05, ""l2_regularization"": 1.0}"
+GradientBoosting,0.94241,0.89649,0.93586,0.97153,0.72809,0.83238,0.0546,0.20003,0.94003,0.896,0.93645,0.97453,0.72849,0.83374,0.05429,0.20003,default
+RandomForest,0.93443,0.88755,0.92954,0.93308,0.73021,0.81927,0.06314,0.23251,0.93081,0.88444,0.92797,0.92722,0.72779,0.81549,0.06388,0.23524,default
+LogisticRegression,0.88266,0.73363,0.79686,0.52292,0.81273,0.63638,0.13847,0.42643,0.87979,0.73005,0.79778,0.52449,0.80818,0.63614,0.13908,0.43062,default

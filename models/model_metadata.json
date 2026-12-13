@@ -1,0 +1,151 @@
+{
+  "best_model_name": "HistGradientBoosting",
+  "trained_at_utc": "2026-12-13T07:54:46.007378+00:00",
+  "random_state": 42,
+  "cv_folds": 5,
+  "feature_columns": [
+    "person_age",
+    "person_income",
+    "person_emp_length",
+    "loan_amnt",
+    "loan_int_rate",
+    "loan_percent_income",
+    "cb_person_cred_hist_length",
+    "person_home_ownership",
+    "loan_intent",
+    "loan_grade",
+    "cb_person_default_on_file"
+  ],
+  "thresholds": {
+    "default_threshold": 0.5,
+    "f1_optimal_threshold": 0.455,
+    "f1_optimal_oof_f1": 0.8299,
+    "portfolio_optimal_threshold": 0.135,
+    "portfolio_min_oof_cost": 8481862.5
+  },
+  "recommended_threshold": 0.455,
+  "risk_tiers": [
+    {
+      "label": "Low Risk",
+      "min_prob": 0.0,
+      "max_prob": 0.2,
+      "action": "Auto-Approve"
+    },
+    {
+      "label": "Moderate Risk",
+      "min_prob": 0.2,
+      "max_prob": 0.45,
+      "action": "Standard Review / Approve with Conditions"
+    },
+    {
+      "label": "High Risk",
+      "min_prob": 0.45,
+      "max_prob": 0.7,
+      "action": "Manual Underwriting Review"
+    },
+    {
+      "label": "Very High Risk",
+      "min_prob": 0.7,
+      "max_prob": 1.01,
+      "action": "Decline / High Collateral Required"
+    }
+  ],
+  "cleaning_summary": {
+    "initial_rows": 32581,
+    "duplicates_removed": 165,
+    "invalid_age_rows_removed": 5,
+    "invalid_emp_length_nullified": 2,
+    "final_rows": 32411,
+    "missing_values_before_imputation": {
+      "person_emp_length": 889,
+      "loan_int_rate": 3094
+    },
+    "default_rate": 0.21872203881398292,
+    "train_rows": 25928,
+    "test_rows": 6483,
+    "train_default_rate": 0.21872107374267202,
+    "test_default_rate": 0.2187258985037791
+  },
+  "model_comparison": [
+    {
+      "model": "HistGradientBoosting",
+      "cv_roc_auc": 0.94317,
+      "cv_pr_auc": 0.89769,
+      "cv_accuracy": 0.93451,
+      "cv_precision": 0.96818,
+      "cv_recall": 0.72439,
+      "cv_f1": 0.82873,
+      "cv_brier_score": 0.05394,
+      "cv_log_loss": 0.1937,
+      "test_roc_auc": 0.93981,
+      "test_pr_auc": 0.89554,
+      "test_accuracy": 0.93676,
+      "test_precision": 0.97637,
+      "test_recall": 0.72849,
+      "test_f1": 0.83441,
+      "test_brier_score": 0.05322,
+      "test_log_loss": 0.19293,
+      "tuned_params": "{\"min_samples_leaf\": 40, \"max_leaf_nodes\": 45, \"max_iter\": 250, \"learning_rate\": 0.05, \"l2_regularization\": 1.0}"
+    },
+    {
+      "model": "GradientBoosting",
+      "cv_roc_auc": 0.94241,
+      "cv_pr_auc": 0.89649,
+      "cv_accuracy": 0.93586,
+      "cv_precision": 0.97153,
+      "cv_recall": 0.72809,
+      "cv_f1": 0.83238,
+      "cv_brier_score": 0.0546,
+      "cv_log_loss": 0.20003,
+      "test_roc_auc": 0.94003,
+      "test_pr_auc": 0.896,
+      "test_accuracy": 0.93645,
+      "test_precision": 0.97453,
+      "test_recall": 0.72849,
+      "test_f1": 0.83374,
+      "test_brier_score": 0.05429,
+      "test_log_loss": 0.20003,
+      "tuned_params": "default"
+    },
+    {
+      "model": "RandomForest",
+      "cv_roc_auc": 0.93443,
+      "cv_pr_auc": 0.88755,
+      "cv_accuracy": 0.92954,
+      "cv_precision": 0.93308,
+      "cv_recall": 0.73021,
+      "cv_f1": 0.81927,
+      "cv_brier_score": 0.06314,
+      "cv_log_loss": 0.23251,
+      "test_roc_auc": 0.93081,
+      "test_pr_auc": 0.88444,
+      "test_accuracy": 0.92797,
+      "test_precision": 0.92722,
+      "test_recall": 0.72779,
+      "test_f1": 0.81549,
+      "test_brier_score": 0.06388,
+      "test_log_loss": 0.23524,
+      "tuned_params": "default"
+    },
+    {
+      "model": "LogisticRegression",
+      "cv_roc_auc": 0.88266,
+      "cv_pr_auc": 0.73363,
+      "cv_accuracy": 0.79686,
+      "cv_precision": 0.52292,
+      "cv_recall": 0.81273,
+      "cv_f1": 0.63638,
+      "cv_brier_score": 0.13847,
+      "cv_log_loss": 0.42643,
+      "test_roc_auc": 0.87979,
+      "test_pr_auc": 0.73005,
+      "test_accuracy": 0.79778,
+      "test_precision": 0.52449,
+      "test_recall": 0.80818,
+      "test_f1": 0.63614,
+      "test_brier_score": 0.13908,
+      "test_log_loss": 0.43062,
+      "tuned_params": "default"
+    }
+  ]
+}
